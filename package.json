@@ -1,11 +1,16 @@
 {
-  "name": "vite-project",
-  "private": true,
+  "name": "atom-ui-kit",
   "version": "0.0.0",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "description": "React UI kit: Toast on top of react-toastify",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KonstantinKinzh/toast-component.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build && tsc -p tsconfig.build.json",
@@ -31,10 +36,6 @@
     "react": ">=18",
     "react-dom": ">=18"
   },
-  "dependencies": {
-    "react": ">=18",
-    "react-dom": ">=18"
-  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.19.2",
@@ -45,6 +46,8 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-toastify": "^11.2.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.72.1",

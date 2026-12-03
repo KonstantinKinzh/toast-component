@@ -1,2 +1,1 @@
-export { ToastProvider } from "./components/Toast";
-export { toaster } from "./components/Toast";
+export * from "./components/Toast";

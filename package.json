@@ -13,6 +13,7 @@
   },
   "scripts": {
     "dev": "vite",
+    "start": "vite --open",
     "build": "vite build && tsc -p tsconfig.build.json",
     "lint": "eslint .",
     "preview": "vite preview",

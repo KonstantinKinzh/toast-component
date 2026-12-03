@@ -842,4 +842,4 @@ var Ie = {
 	clear: () => W.dismiss(),
 	isActive: (e) => W.isActive(e)
 };
-export { ke as ToastProvider, Ie as toaster };
+export { Ee as DEFAULT_DURATION, ke as ToastProvider, Ie as toaster };
